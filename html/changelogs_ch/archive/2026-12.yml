@@ -198,3 +198,6 @@
 2026-12-26:
   CHOMPStation2StaffMirrorBot:
   - refactor: moves old byond UIs to tgui
+2026-12-27:
+  CHOMPStation2StaffMirrorBot:
+  - qol: block posts the holiday messages
